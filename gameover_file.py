@@ -13,7 +13,7 @@ class GameOverView(arcade.View):
         super().__init__()
 
     def on_show_view(self):
-        self.window.background_color = arcade.color.GREEN_YELLOW
+        self.window.background_color = (71, 45, 60)
 
         # check if the user got a high score.
         #   The "with" block was sourced from

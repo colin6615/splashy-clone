@@ -1,6 +1,5 @@
 * Splashy is a 3D, casual mobile game by Voodoo. Voodoo removed it from Apple app-store, so I made a 2D version of it. 
-* To improve my Python coding skills, I minimized my usage of AI to write or analyze Python code in this repository.
-* credits are in the CREDITS.md file
+* To improve my Python coding skills, I did not use AI to write or analyze Python code in this repository.
 # Known Issues
 * if you try to exit the game during a coin party, the game will wait several seconds before exiting
 * If you move the mouse too fast during a coin party, you might die.

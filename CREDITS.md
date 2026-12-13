@@ -2,4 +2,4 @@
 * Game design and mechanics inspired by Voodoo's mobile game, *Splashy*.
 * To improve my Python coding skills, I minimized my usage of AI to write or analyze Python code in this repository.
 * assets
-    * Image (`.png`) and audio (`.wav`) files from [Kenney.nl](https://kenney.nl/). Licensed under CC0 1.0 Universal (Public Domain)
+    * Assets are have CC0 or similar licences. Many files are from [Kenney.nl](https://kenney.nl/). 

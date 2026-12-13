@@ -10,12 +10,12 @@ import camera_file
 # If you make these physics constants too extreme,
 # then the player moves too fast, causing problems
 # NOTE: represented by the letter g in physics
-GRAVITATIONAL_ACCELERATION = 0.14
+GRAVITATIONAL_ACCELERATION = 0.11
 
 # (float) decrease DRAG_COEFFICIENT = player hovers over the apex of their jump arc for longer. Player is slower at the top of their bounce.
 # NOTE: In real life, the drag coefficient usually has a positive value; acceleration's magntiude DECREASES if speed INCREASES. In this game, I made it a negative value so that acceleration's magnitude INCREASES if speed INCREASES
 # NOTE: represented by the letter b in physics
-DRAG_COEFFICIENT = -0.16
+DRAG_COEFFICIENT = -0.11
 
 # (float) how much energy the player conserves during a bounce.
 # 1 = no energy is lost. The player will bounce back to their original y-position.
@@ -58,7 +58,7 @@ pad = {
 target = {
     "name": "target",
     "image_scale": 64 / 448,
-    "spawn_rate": 0.25,
+    "spawn_rate": 0.19,
     "height from pad": 38,
     "sound": arcade.load_sound(":resources:/sounds/jump3.wav"),
 }
@@ -66,19 +66,19 @@ target = {
 coin = {
     "name": "coin",
     "image_scale": 0.2222,
-    "spawn_rate": 0.15,
+    "spawn_rate": 0.19,
     "height from pad": 150,
     # if the user gets over the max number of coins, then they will earn a party!
-    "party_count": 12,
+    "party_count": 8,
     "sound": arcade.load_sound(":resources:/sounds/coin5.wav"),
-    "seconds_per_party": 6.5,
+    "seconds_per_party": 9.5,
 }
 
 
 spike = {
     "name": "spike",
     "image_scale": 0.14,
-    "spawn_rate": 0.15,
+    "spawn_rate": 0.13,
     "height from pad": 45,
 }
 

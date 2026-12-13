@@ -49,7 +49,6 @@ pad = {
     "start_x_min": int(camera_file.My_camera.internal_width / 4),
     "start_x_max": int(camera_file.My_camera.internal_width * 3 / 4),
     "sound": arcade.load_sound("assets/pad.wav"),
-    
     # sprites are alternated
     # the first, second, and third pads use image_path_1, image_path_2, and image_path_1, respectively.
     "image_path_1": "assets/pad.png",
@@ -58,15 +57,15 @@ pad = {
 
 target = {
     "name": "target",
-    "image_scale": 1,
+    "image_scale": 48 / 448,
     "spawn_rate": 0.25,
-    "height from pad": 25,
+    "height from pad": 38,
     "sound": arcade.load_sound("assets/target.wav"),
 }
 
 coin = {
     "name": "coin",
-    "image_scale": 0.66,
+    "image_scale": 0.2222,
     "spawn_rate": 0.15,
     "height from pad": 150,
     # if the user gets over the max number of coins, then they will earn a party!
@@ -77,14 +76,14 @@ coin = {
 
 spike = {
     "name": "spike",
-    "image_scale": 2,
+    "image_scale": 0.14,
     "spawn_rate": 0.15,
-    "height from pad": 30,
+    "height from pad": 45,
 }
 
 player = {
     "name": "player",
-    "image_scale": 2,
+    "image_scale": 0.19,
 }
 
 # increase gravity strength during a party.

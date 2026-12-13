@@ -5,9 +5,8 @@
 * if you try to exit the game during a coin party, the game will wait several seconds before exiting
 * Coin party is janky in general
 * If you move the mouse too fast during a coin party, you might die.
-# Demo
-<iframe src="https://archive.org/embed/game-demo3643526" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
-
+# Video Demo
+https://archive.org/details/game-demo3643526
 # How to use
 If you want to play my game, then install Python 3.12
 

@@ -60,7 +60,7 @@ target = {
     "image_scale": 64 / 448,
     "spawn_rate": 0.25,
     "height from pad": 38,
-    "sound": arcade.load_sound("assets/target.wav"),
+    "sound": arcade.load_sound(":resources:/sounds/jump3.wav"),
 }
 
 coin = {
@@ -70,9 +70,10 @@ coin = {
     "height from pad": 150,
     # if the user gets over the max number of coins, then they will earn a party!
     "party_count": 12,
-    "sound": arcade.load_sound("assets/coin.wav"),
+    "sound": arcade.load_sound(":resources:/sounds/coin5.wav"),
     "seconds_per_party": 6.5,
 }
+
 
 spike = {
     "name": "spike",
@@ -91,7 +92,7 @@ player = {
 # 3 = 3 times stronger.
 gravity_factor_party = 4
 
-death_sound = arcade.load_sound("assets/death.wav")
+death_sound = arcade.load_sound(":resources:/sounds/error4.wav")
 
 instruction_text = "Left click = start, Esc = close, F = fullscreen"
 

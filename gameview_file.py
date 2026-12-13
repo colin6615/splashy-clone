@@ -67,7 +67,7 @@ class GameView(arcade.View):
         # spawn the first 4 pads. this setup must come last.
         items.pad_file.Pad.setup()
 
-        self.background_color = arcade.color.AMAZON
+        self.background_color = (45, 71, 45)
 
     def on_mouse_press(self, x, y, button, key_modifiers):
         """
@@ -109,7 +109,7 @@ class GameView(arcade.View):
                 score_text,
                 x=camera_file.My_camera.internal_width / 2,
                 y=camera_file.My_camera.INERNAL_HEIGHT * 0.92,
-                color=arcade.color.BLACK_BEAN,
+                color=arcade.color.WHITE,
                 font_size=45,
                 anchor_x="center",
             ).draw()
@@ -144,7 +144,7 @@ class GameView(arcade.View):
                     my_constants.instruction_text,
                     x=camera_file.My_camera.internal_width / 2,
                     y=camera_file.My_camera.INERNAL_HEIGHT * 3 / 4,
-                    color=arcade.color.COOL_BLACK,
+                    color=arcade.color.WHITE,
                     font_size=45,
                     anchor_x="center",
                 ).draw()

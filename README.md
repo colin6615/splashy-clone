@@ -13,7 +13,7 @@ If you want to play my game, then install Python 3.12
 python3.12 -m venv venv
 source venv/bin/activate
 
-git clone https://github.com/colin6615/my_arcade_stuff.git
+git clone https://github.com/colin6615/splashy-clone.git
 pip install -r requirements.txt
 ```
 Execute ```main.py```

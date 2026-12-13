@@ -99,7 +99,7 @@ class Pad(items.item_file.Item):
                 player_file.Player.update_acceleration_factor()
 
                 # play sound
-                arcade.play_sound(my_constants.pad["sound"])
+                # arcade.play_sound(my_constants.pad["sound"])
 
                 # delete items on pad
                 # for each thing in items_close_to_pad, remove it

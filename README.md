@@ -1,12 +1,14 @@
-* Splashy is a 3D, casual mobile game by Voodoo. Voodoo removed it from Apple app-store, so I made a 2D version of it. 
+* Splashy is a 3D, casual mobile game by Voodoo. Voodoo removed it from Apple app-store, so I recreated it in 2D.
 * To improve my Python coding skills, I did not use AI to write or analyze Python code in this repository.
-# Known Issues
-* if you try to exit the game during a coin party, the game will wait several seconds before exiting
-* If you move the mouse too fast during a coin party, you might die.
 # Video Demo
 https://archive.org/details/game-demo3643526
-# How to use
-If you want to play my game, then install Python 3.12
+# Credits
+* This repo relies heavily on Arcade, a Python Library for coding 2D arcade games.
+* Some of my code is adapted from examples in the textbook [*Arcade Academy - Learn Python*](https://learn.arcade.academy/) by Paul Craven.
+* Assets have CC0 or similar licences. Many asset files are from [Kenney.nl](https://kenney.nl/). 
+
+# How to install
+Use Python 3.12 and Arcade 3.3.3
 
 ```
 # Make a virtual enviornment (optional, but recommended)

@@ -3,7 +3,6 @@
 * credits are in the CREDITS.md file
 # Known Issues
 * if you try to exit the game during a coin party, the game will wait several seconds before exiting
-* Coin party is janky in general
 * If you move the mouse too fast during a coin party, you might die.
 # Video Demo
 https://archive.org/details/game-demo3643526

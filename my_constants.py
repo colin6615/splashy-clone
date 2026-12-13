@@ -57,7 +57,7 @@ pad = {
 
 target = {
     "name": "target",
-    "image_scale": 48 / 448,
+    "image_scale": 64 / 448,
     "spawn_rate": 0.25,
     "height from pad": 38,
     "sound": arcade.load_sound("assets/target.wav"),
